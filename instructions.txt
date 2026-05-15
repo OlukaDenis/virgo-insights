@@ -1,0 +1,53 @@
+Act as an expert software architect and senior developer. Your task is to generate a comprehensive technical specification and implementation plan for a dynamic dashboard application.
+
+Project Overview
+The goal is to build a web-based dashboard builder that handles two primary input types: static file uploads (CSV/JSON) and dynamic API endpoints. The system must use a Large Language Model to analyze data structures, suggest visualizations, and generate code or configurations for the UI.
+
+System Requirements
+Data Ingestion Layer
+
+Create a module to handle CSV/JSON uploads.
+
+Implement a dynamic fetcher for REST APIs that supports custom headers and authentication tokens.
+
+Develop a data normalization service to convert disparate sources into a unified JSON format for analysis.
+
+AI Logic Engine
+
+Use a Large Language Model to perform a schema scan of the ingested data.
+
+The engine should identify data types, such as timestamps, categories, and numerical values.
+
+Generate a JSON configuration object that maps specific data fields to appropriate chart types, including bar charts, line graphs, and heatmaps.
+
+Dynamic UI Framework
+
+Build a grid-based layout system where users can drag and resize components.
+
+Implement a state management system to ensure charts update in real time when the API data changes.
+
+Provide a customization panel for users to override AI-suggested colors, labels, and chart types.
+
+Tech Stack Constraints
+
+Frontend: React, Vite, Typescript, Tanstack
+
+Visualizations: Recharts, D3.js, Framer Motion
+
+Backend: Node.js with Nest.js, Typescript
+
+AI Integration: Gemini API for data reasoning and configuration generation.
+
+Requested Output
+Provide the following in your response:
+
+A structured system architecture diagram in text.
+
+A detailed prompt that I can send to the Gemini API to transform a raw data schema into a dashboard configuration object.
+
+A sample JSON schema for the dashboard configuration.
+
+Step-by-step instructions for setting up the deployment pipeline.
+
+Tone and Style
+Use clear, technical language. Focus on modularity and scalability. Ensure the instructions are actionable for a developer with senior-level experience. Avoid metaphors. Focus on the data flow and functional logic.
